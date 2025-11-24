@@ -2,7 +2,6 @@ import axios from 'axios'
 
 const API_BASE_URL = 'http://localhost:5050/api'
 
-// Get session ID from localStorage or generate new one
 export const getSessionId = () => {
   let sessionId = localStorage.getItem('session_id')
   if (!sessionId) {

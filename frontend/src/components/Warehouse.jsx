@@ -41,7 +41,6 @@ function Warehouse() {
     try {
       await fulfillOrder(orderId)
       alert('Order marked as fulfilled!')
-      // Reload orders
       const data = await getWarehouseOrders(status)
       setOrders(data)
       setPackingList(null)
